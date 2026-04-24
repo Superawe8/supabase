@@ -1,0 +1,12 @@
+# Supabase local runtime files
+.temp/
+.branches/
+
+# Optional local environment files
+.env
+.env.local
+.env.*.local
+
+# OS junk
+.DS_Store
+Thumbs.db
